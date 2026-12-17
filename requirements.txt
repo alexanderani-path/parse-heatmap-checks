@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+scikit-learn
+torch
+h5py
+openslide-python
+joblib
+matplotlib
+fonttools
+openpyxl

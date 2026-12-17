@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "parse-heatmap-checks: code for the PARSE worked example"
+authors:
+  - family-names: Alexanderani
+    given-names: Mohammad
+    affiliation: "Department of Pathology and Computational Pathology & AI Center of Excellence (CPACE), University of Pittsburgh School of Medicine"
+license: MIT
+repository-code: "https://github.com/alexanderani-path/parse-heatmap-checks"
+preferred-citation:
+  type: article
+  title: "Red is not a reason: the PARSE framework for testing attention heatmaps in computational pathology"
+  authors:
+    - family-names: Alexanderani
+      given-names: Mohammad
+    - family-names: Pearce
+      given-names: Thomas
+    - family-names: Hanna
+      given-names: Matthew
+    - family-names: Pantanowitz
+      given-names: Liron
+    - family-names: Rashidi
+      given-names: Hooman
+  journal: "Patterns"
+  status: submitted
