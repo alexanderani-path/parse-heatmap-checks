@@ -20,9 +20,9 @@ The worked example applies the checks to an attention model (CLAM, single branch
 
 ## Which checks to report
 
-![PARSE decision chart: which checks to report for a heatmap](docs/parse_decision_chart.png)
+![PARSE in practice: which checks to report for a heatmap, what passing and failing look like, and what to do when a check cannot be run or fails](docs/parse_figure2.png)
 
-*Which checks to report for a heatmap, and what to write when a check cannot be run or fails (Figure S1 of the article).*
+*Which checks to report for a heatmap, what passing and failing look like (illustrative values), and what to do when a check cannot be run or fails (Figure 2 of the article).*
 
 **Site size.** Judge performance by site only at sites with enough cases of the rarer class. With 10 such cases, and about five times as many of the commoner class, the standard error of the area under the curve (Hanley and McNeil, *Radiology* 1982;143:29–36) allows a fall from 0.90 to about 0.70 to be detected; report smaller sites as too small to judge.
 
