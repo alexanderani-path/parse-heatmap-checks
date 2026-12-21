@@ -41,7 +41,7 @@ The scripts work on a trained attention model (here CLAM, https://github.com/mah
 
 ## Pre-set readings
 
-Each threshold for reading a result was set before the analysis it applies to; the cut-offs are judgments.
+Each threshold in the table below was set before the analysis it applies to; the cut-offs are judgments.
 
 | Analysis | Reading |
 |---|---|
