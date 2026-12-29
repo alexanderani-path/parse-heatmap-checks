@@ -37,7 +37,13 @@ The worked example applies the checks to an attention model (CLAM, single branch
 | `parse/attention_checks_signed.py` | Exact signed contribution of each tile (single-branch attention): share of the most-attended tiles that push against the call |
 | `parse/attention_checks_kras.py` | Control label for the two-label comparison |
 
-The scripts work on a trained attention model (here CLAM, https://github.com/mahmoodlab/CLAM; `CLAM_DIR` points to its code and `PARSE_ROOT` to the working folder) and its tile features; requirements are listed in `requirements.txt`. Model training is not part of this package. Not included: model weights, tile features and slide images; UNI2-h features require access approval from its authors.
+## Code availability
+
+This package contains the code for the PARSE checks applied in the worked example. The models were trained with the public CLAM code (Lu et al., *Nature Biomedical Engineering* 2021;5:555–570; https://github.com/mahmoodlab/CLAM), and the scripts work on such a trained attention model and its tile features (`CLAM_DIR` points to the CLAM code and `PARSE_ROOT` to the working folder); requirements are listed in `requirements.txt`.
+
+Not included: model training, model weights, tile features and slide images; UNI2-h features require access approval from its authors. The paired-sample check has no script: TCGA has no patient with slides of different MSI status, so it could not be run in the worked example.
+
+The slides and molecular labels are public, de-identified data from The Cancer Genome Atlas (PanCancer Atlas release), available through the National Cancer Institute Genomic Data Commons (https://portal.gdc.cancer.gov).
 
 ## Pre-set readings
 
